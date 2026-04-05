@@ -1,4 +1,5 @@
-# AI-Powered-Image-Steganography-using-Deep-CNN (ImageNet + Binary CIFAR(For Watermarking Networks)
+# AI-Powered-Image-Steganography-using-Deep-CNN 
+# Dataset link: [(ImageNet + Binary CIFAR(For Watermarking Networks)](https://www.kaggle.com/datasets/sameer89/imagenet-binary-cifarfor-watermarking-networks)
 ## 📌 Project Overview
 
 This project presents an advanced **Deep Learning-based Image Steganography system** designed to securely hide a secret image (watermark/mark) inside a cover image. Unlike traditional methods such as Least Significant Bit (LSB), this approach leverages a **Convolutional Encoder-Decoder architecture** to automatically learn optimal data hiding strategies.
